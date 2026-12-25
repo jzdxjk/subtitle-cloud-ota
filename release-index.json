@@ -2,6 +2,12 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "v4.0.51",
+      "channel": "stable",
+      "kind": "ota",
+      "notes": "# v4.0.51 · OTA 更新\n\n- 字幕复用的两个开关与模型及翻译设置统一使用「保存本组」，支持撤销和未保存离开提示。"
+    },
+    {
       "version": "v4.0.50",
       "channel": "stable",
       "kind": "image",
