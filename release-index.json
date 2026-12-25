@@ -2,6 +2,12 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "v4.0.52",
+      "channel": "stable",
+      "kind": "image",
+      "notes": "# v4.0.52 · 镜像更新\n\n- Colab 授权检查通过字幕云网络代理实际在线验证，区分授权失效、权限不足及网络异常。\n- 原 Colab 会话无法核对时显示明确原因，可确认终止后手动重试，不自动重复推理。\n- 完善任务诊断包，保留完整脱敏日志、任务状态及实际 HTTP 错误等证据。"
+    },
+    {
       "version": "v4.0.51",
       "channel": "stable",
       "kind": "ota",
